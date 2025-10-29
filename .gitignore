@@ -1,0 +1,70 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+### Windows ###
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+### Build ###
+target/
+build/
+.gradle/
+mvnw*
+gradle-app.setting
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+*.log
+
+### Logs e cache ###
+logs/
+*.log
+*.cache
+*.tmp
+
+### Arquivos temporários ###
+*.swp
+*.swo
+*~
+*.bak
+*.orig
